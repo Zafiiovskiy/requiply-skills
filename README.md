@@ -1,7 +1,8 @@
 # Requiply Skills
 
-Agent Skills that help Claude operate the [Requiply](https://requiply.com) rental
-& booking management MCP server effectively.
+Agent Skills for [Requiply](https://requiply.com) rental & booking management:
+operating a rental business through the Requiply MCP server, and building rental
+websites on Requiply with Nuxt.
 
 ## Skills
 
@@ -21,16 +22,35 @@ question.
 - **Reference:** [`requiply-assistant/reference.md`](requiply-assistant/reference.md)
   (full per-tool catalog)
 
+### [`requiply-nuxt`](requiply-nuxt/)
+
+Builds rental business websites with Nuxt and the
+[`@requiply/nuxt`](https://www.npmjs.com/package/@requiply/nuxt) module: setup and
+API key safety, which component or composable fits which page, server rendering
+for SEO, custom product cards with `<RequiplyProduct>`, theming the booking
+widgets (tokens, wording, CSS parts), server routes with the secret key, and how
+to verify the result.
+
+- **Entry point:** [`requiply-nuxt/SKILL.md`](requiply-nuxt/SKILL.md)
+- **Reference:** [`requiply-nuxt/reference.md`](requiply-nuxt/reference.md)
+  (every option, prop, composable field, theme token, CSS part and message key)
+
 ## Layout
 
 ```
 requiply-assistant/
 ├── SKILL.md      # core operating manual (loaded when the skill triggers)
 └── reference.md  # detailed per-tool parameter catalog (read on demand)
+requiply-nuxt/
+├── SKILL.md      # rules, page recipes and checks for Nuxt sites
+└── reference.md  # full module API (read on demand)
 ```
 
 ## Usage
 
-This skill is designed to be paired with the Requiply MCP server. Once installed,
-Claude loads it whenever the user works with their Requiply rental business
-through the MCP tools.
+`requiply-assistant` pairs with the Requiply MCP server: Claude loads it whenever
+the user works with their Requiply rental business through the MCP tools.
+
+`requiply-nuxt` loads when a coding agent works on a Nuxt site that shows a
+Requiply catalog, takes bookings or restyles the booking widgets. Copy the folder
+into your project's `.claude/skills/` (or your agent's skills directory).
