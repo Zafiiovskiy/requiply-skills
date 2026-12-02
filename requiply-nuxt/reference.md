@@ -68,7 +68,7 @@ Use inside `useAsyncData` for server rendering.
 
 ### `useRequiplyServer(event?)` (`server/` only, auto-imported)
 
-The client with the secret key. Throws if no key or not an `rq_sk_` key.
+The client with the secret key. Throws if no key or not an `rq_sk_` key. Works on Nitro 2 and on Nitro v3 / Nuxt 5 (from 0.1.1, through `nuxt/server`); in a Nitro v3 or Nuxt 5 server route, import `defineEventHandler` from `nuxt/server`.
 `RequiplyError` is auto-imported in `server/` too.
 
 ### `useRequiplyEmbed()`
